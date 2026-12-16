@@ -2,6 +2,10 @@
 
 Checklist de revisão (perspectiva de dev sênior). Qualquer ❌ bloqueia release.
 
+## 2026-12-16 — Leitura de valores monetários
+
+A função `parseDinheiro` valida o agrupamento antes de remover pontos. `12.34,56` e `1.2.3` são rejeitados. Teste isolado com 12 entradas, incluindo milhares, centavos, valores vazios e grupos inválidos.
+
 ## v1.3.0 (2026-07-10) — SEO + reparcelamento SN/MEI
 
 - ✅ **Anonimato** — SEO só com meta/JSON-LD estáticos; sem analytics, sem `fetch` no browser; `mei.js` script clássico local.
