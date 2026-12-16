@@ -1,5 +1,9 @@
 # DEV-LOG — parcelamentofederal (parcelamento.contbit.tax)
 
+## 2026-12-16 — Leitura de valores monetários
+
+A função `parseDinheiro` valida o agrupamento antes de remover pontos. `12.34,56` e `1.2.3` são rejeitados. Teste isolado com 12 entradas, incluindo milhares, centavos, valores vazios e grupos inválidos.
+
 ## 2026-11-02 - Cabeçalhos HTTP de segurança (v1.3.4)
 
 ### Adicionado
