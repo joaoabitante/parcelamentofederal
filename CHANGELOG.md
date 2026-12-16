@@ -5,6 +5,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · Versiona
 ## [Não publicado]
 
 ### Corrigido
+- Atualizar a sugestão de parcelas com o mínimo do perfil selecionado.
 - Validar os grupos de milhar antes de converter valores para centavos.
 
 ## [1.3.4] - 2026-11-02
