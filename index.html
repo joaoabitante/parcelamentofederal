@@ -1262,7 +1262,10 @@ function montarCartoes() {
       const meta = [];
       if (mod.minParcelas) meta.push(mod.minParcelas + '–' + mod.maxParcelas + '×');
       else meta.push('até ' + mod.maxParcelas + '×');
-      if (mod.perfis && mod.perfis[0]) meta.push('mín. ' + dinheiro(mod.perfis[0].parcelaMinimaCentavos));
+      if (mod.perfis && mod.perfis.length) {
+        const minimos = new Set(mod.perfis.map(p => p.parcelaMinimaCentavos));
+        meta.push(minimos.size > 1 ? 'mínimo por perfil' : 'mín. ' + dinheiro(mod.perfis[0].parcelaMinimaCentavos));
+      }
       if (mod.modoReparcelamento) meta.push('reparcelamento');
       const btn = el('button', {
         type: 'button', class: 'cartao-modulo',
@@ -1443,16 +1446,21 @@ function abrirModulo(mod) {
     const elS = $('#sugestao-parcelas');
     if (!elS) return;
     const v = parseDinheiro($('#f-valor').value);
-    const min = (mod.perfis[0] && mod.perfis[0].parcelaMinimaCentavos) || 0;
+    const selecionado = document.querySelector('input[name="perfil"]:checked');
+    const perfil = mod.perfis.find(p => p.id === selecionado?.value) || mod.perfis[0];
+    const min = perfil?.parcelaMinimaCentavos;
     if (!v || !min) { elS.hidden = true; return; }
     // aproximação: só principal (sem mora) — orientação de teto
-    const nMax = Math.min(mod.maxParcelas, Math.max(mod.minParcelas || 1, Math.floor(v / min)));
+    const nMax = Math.min(mod.maxParcelas, Math.floor(v / min));
     elS.hidden = false;
-    elS.textContent = 'Orientação: com o valor informado (sem mora), cabem no máximo cerca de ' +
-      nMax + ' parcelas de ' + dinheiro(min) + ' (antes de multa/juros). Ajuste após calcular.';
+    elS.textContent = nMax < (mod.minParcelas || 1)
+      ? 'O principal não cobre o número mínimo de parcelas deste perfil. Confira o resultado após calcular.'
+      : 'Orientação com base no principal, sem multa ou juros. Até ' + nMax +
+        (nMax === 1 ? ' parcela' : ' parcelas') + ' com mínimo de ' + dinheiro(min) + ' por parcela.';
   };
   const valorEl = $('#f-valor');
   if (valorEl) valorEl.addEventListener('input', atualizarSugestaoN);
+  document.querySelectorAll('input[name="perfil"]').forEach(r => r.addEventListener('change', atualizarSugestaoN));
   atualizarSugestaoN();
 
   // ajusta teto de parcelas de entrada ao trocar perfil (transação)

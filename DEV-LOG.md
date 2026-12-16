@@ -1,5 +1,9 @@
 # DEV-LOG — parcelamentofederal (parcelamento.contbit.tax)
 
+## 2026-12-16 — Orientação por perfil
+
+A sugestão usa o perfil ativo e reage à troca de contribuinte. O cálculo final e a tabela SELIC permanecem inalterados. Com R$ 1.000 de principal no Regularize, a simulação da troca PF → PJ → PF mostrou 10 → 2 → 10 parcelas.
+
 ## 2026-12-16 — Leitura de valores monetários
 
 A função `parseDinheiro` valida o agrupamento antes de remover pontos. `12.34,56` e `1.2.3` são rejeitados. Teste isolado com 12 entradas, incluindo milhares, centavos, valores vazios e grupos inválidos.
