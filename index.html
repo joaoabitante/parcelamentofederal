@@ -583,7 +583,7 @@ dialog::backdrop { background: rgba(0, 0, 0, .55); }
   <div class="acoes-topo nao-imprimir" style="display:flex;flex-wrap:wrap;gap:.5rem;align-items:center">
     <a href="./sobre.html" class="link-sobre-autor">Sobre o autor</a>
     <button type="button" id="btn-tema" aria-pressed="false">🌙 Tema escuro</button>
-    <button type="button" id="btn-limpar-dados">🧹 Limpar dados locais</button>
+    <button type="button" id="btn-limpar-dados">Redefinir tema e último módulo</button>
   </div>
 </header>
 
@@ -1774,7 +1774,7 @@ $('#btn-limpar-dados').addEventListener('click', () => {
   aplicarTema('');
   montarCartoes();
   $('#status-app').textContent =
-    'Dados locais removidos. Este site só guardava preferência de tema e último módulo aberto — nunca valores ou datas.';
+    'Preferências de tema e último módulo removidas.';
 });
 
 /* ---------- modais (SELIC e changelog) ---------- */

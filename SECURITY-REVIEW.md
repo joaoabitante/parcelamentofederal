@@ -72,3 +72,8 @@ A função `parseDinheiro` valida o agrupamento antes de remover pontos. `12.34,
 ## Veredicto
 
 **Liberado para uso local/desenvolvimento.** Release público condicionado às pendências ⚠️ de conferência da tabela SELIC e dos valores mínimos vigentes (ver DEV-LOG.md).
+
+
+## 2026-12-18 · Preferências
+
+O botão de redefinição informa que remove o tema e o último módulo. Mantidas as duas chaves locais, sem novos dados, requisições ou alterações no cálculo e na rotina SELIC.

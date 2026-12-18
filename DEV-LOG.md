@@ -112,3 +112,8 @@ A função `parseDinheiro` valida o agrupamento antes de remover pontos. `12.34,
 - Confirmar a IN da DIRPF do exercício corrente (regra das 8 quotas).
 - Encargo legal do DL 1.025/69 (10%/20%): confirmar aplicação atual na PGFN (transações podem substituí-lo).
 - Decidir hospedagem (Cloudflare Workers/Pages como o premioelisaofiscal?) — o site funciona também aberto direto do arquivo.
+
+
+## 2026-12-18 · Preferências
+
+O botão de redefinição informa que remove o tema e o último módulo. Mantidas as duas chaves locais, sem novos dados, requisições ou alterações no cálculo e na rotina SELIC.
