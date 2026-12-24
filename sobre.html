@@ -208,9 +208,9 @@ html:not([data-tema="claro"]):not([data-tema="escuro"]) .give-first{
 .btn-ghost{background:var(--superficie); color:var(--texto)}
 .btn-ghost:hover{border-color:var(--primaria); color:var(--primaria)}
 
-.links-grid{display:grid; gap:.55rem; margin-top:.8rem}
+.links-grid{display:grid; grid-template-columns:minmax(0,1fr); gap:.55rem; margin-top:.8rem}
 .links-grid a{
-  display:flex; justify-content:space-between; align-items:center; gap:.5rem;
+  display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.5rem;
   text-decoration:none; padding:.7rem .85rem; border-radius:.65rem;
   border:1px solid var(--borda); background:var(--fundo); color:var(--texto); font-weight:600;
 }
