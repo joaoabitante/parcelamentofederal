@@ -10,6 +10,9 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · Versiona
 - Atualizar a sugestão de parcelas com o mínimo do perfil selecionado.
 - Validar os grupos de milhar antes de converter valores para centavos.
 
+### Removido
+- Links para o Portal do Cliente (`app.contbit.tax`), que saiu do ar, na página Sobre.
+
 ## [1.3.4] - 2026-11-02
 
 ### Segurança
