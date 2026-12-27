@@ -77,3 +77,7 @@ A função `parseDinheiro` valida o agrupamento antes de remover pontos. `12.34,
 ## 2026-12-18 · Preferências
 
 O botão de redefinição informa que remove o tema e o último módulo. Mantidas as duas chaves locais, sem novos dados, requisições ou alterações no cálculo e na rotina SELIC.
+
+## Revisão local de 27/12/2026
+
+Remoção de estilos e scripts executáveis embutidos. CSP com default-src none, scripts e estilos locais e conexão limitada ao robots.txt. Sem novas dependências ou modificação da automação SELIC. Revisão local com Playwright, sem publicação.
