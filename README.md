@@ -35,7 +35,8 @@ A tabela cobre de janeiro/1995 até o último mês fechado; o mês corrente fica
 ## Estrutura
 
 ```
-index.html               shell + wizard + motor de cálculo
+index.html + index.css + index.js    interface e motor de cálculo
+sobre.html + sobre.css + sobre.js    apresentação
 modules/                 regras de cada tributo (base legal comentada)
 lib/                     multa de mora e juros SELIC
 data/selic-tabela.js     tabela SELIC local editável

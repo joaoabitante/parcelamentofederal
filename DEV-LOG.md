@@ -117,3 +117,7 @@ A função `parseDinheiro` valida o agrupamento antes de remover pontos. `12.34,
 ## 2026-12-18 · Preferências
 
 O botão de redefinição informa que remove o tema e o último módulo. Mantidas as duas chaves locais, sem novos dados, requisições ou alterações no cálculo e na rotina SELIC.
+
+## Revisão local de 27/12/2026
+
+Reorganização de interface, sem alteração nas regras dos sete módulos. Testes de regressão no Chrome em 320, 390, 768 e 1366 px. Controle de MEI com R$ 6.000 e 20% de multa no mesmo dia, 12 parcelas, consolidado R$ 7.200. Entrada de 12,5 parcelas rejeitada.

@@ -4,6 +4,10 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · Versiona
 
 ## [Não publicado]
 
+- Simulador com escolha por modalidade, indicador da SELIC mensal e foco por teclado nas tabelas.
+- Rejeita parcelas fracionárias sem truncar a entrada. Preserva o motor e a atualização mensal do BCB.
+- CSS e JavaScript locais com política de segurança sem unsafe-inline. Atualiza sitemap e robots.txt.
+
 - Especifica que redefinir preferências remove o tema e o último módulo.
 
 ### Corrigido
