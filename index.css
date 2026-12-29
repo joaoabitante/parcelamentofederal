@@ -47,7 +47,7 @@ html[data-tema="escuro"] {
 html { font-size: 16px; }
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: "Segoe UI", Calibri, Arial, sans-serif;
   background: var(--fundo);
   color: var(--texto);
   line-height: 1.55;
@@ -355,7 +355,7 @@ header.topo{padding:1rem max(1rem,calc(50% - 33rem))}
 .acoes-topo a{margin-right:.5rem}
 .passos ol{gap:.5rem}
 .passos li{border:0;background:none;padding:.35rem .7rem}
-.hero-seo{position:relative;background:linear-gradient(112deg,#063d35,#086746);border:none;padding:2rem 15rem 2rem 2rem;overflow:hidden;border-radius:1.2rem}
+.hero-seo{position:relative;background:#063d35;border:none;padding:2rem 15rem 2rem 2rem;overflow:hidden;border-radius:1.2rem}
 .hero-seo h1{font-size:clamp(1.85rem,4vw,3rem);color:white;letter-spacing:-.045em}
 .hero-seo p{color:#f2fff8;font-size:1.05rem}
 .hero-seo .eyebrow-seo{font-size:.76rem;color:#b7ffcf;margin-bottom:.45rem}
